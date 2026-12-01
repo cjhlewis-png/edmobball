@@ -21,6 +21,7 @@
 </main>
 <script>
 const watched=[
+{type:"camp",date:"2026-12-31",title:"NWEBC 2027 winter training",body:"Registration is open for boys and girls ages 7–16. New-student fee: $400, including a 2027 reversible jersey; a $200 down payment is available for e-transfer registrations, and balances are due December 31. The organizer has not yet posted the 2027 training schedule.",source:"NorthWest Edmonton Ballers Club",url:"https://www.nwebc.ca/registration/"},
 {type:"watch",title:"Watch: NWEBC 2027 boys’ elite-team tryouts",body:"NorthWest Edmonton Ballers Club says registration is open for 2027 U11, U13, U15 and U17 boys’ elite-team tryouts. The organizer has not yet posted the tryout dates, location or fee.",source:"NorthWest Edmonton Ballers Club",url:"https://www.nwebc.ca/"},
 {type:"tryout",date:"2027-01-02",title:"Altitude spring 2027 girls’ tryouts",body:"U14 and U16 registration is open. Altitude also lists U13 and U15 tryouts for January 2–3, but their exact times, location and registration availability are not yet posted. Spring teams run March–July; maximum team cost is $1,300 for U13/U15 and $1,500 for U14/U16, before travel.",source:"Altitude Basketball Club",url:"https://www.altitudebasketball.ca/teams"},
 {type:"watch",date:"2027-06-11",title:"Watch: Showdown Series 2027 calendar",body:"Seven Edmonton tournaments are posted: June JamFest (June 11–13), Bring The Heat (July 23–25), Summer Gauntlet (August 13–15), Royal Showdown (August 27–29), Autumn Showdown (October 22–24), November Rumble (November 12–14) and Sub-Zero Showdown (November 19–21). Divisions and pricing are still coming, so U13–U16 eligibility is not yet confirmed.",source:"Showdown Series",url:"https://eliteacesathletics.com/showdownseries/tournaments"},
@@ -48,16 +49,16 @@ const clubs=[
 {title:"Northwest Zone Basketball Association",tag:"Community / zone",body:"Northwest Edmonton zone association with registration and evaluation information.",url:"https://northwestbasketball.ca/",source:"northwestbasketball.ca"}
 ];
 const sources=[
-{title:"NorthWest Edmonton Ballers Club",tag:"Club",body:"Training registrations and elite-team tryout notices for northwest Edmonton.",url:"https://www.nwebc.ca/",source:"Last checked 27 Nov 2026"},
-{title:"Altitude Basketball Club",tag:"Club",body:"Spring team, tryout, age-group and fee information for Edmonton-area girls’ programs.",url:"https://www.altitudebasketball.ca/teams",source:"Last checked 27 Nov 2026"},
-{title:"Swoosh Canada Tournaments",tag:"Tournaments",body:"Edmonton tournament dates, divisions, venues and registration links.",url:"https://www.swooshcanadatournaments.com/upcoming-tournaments",source:"Last checked 27 Nov 2026"},
-{title:"Showdown Series",tag:"Tournaments",body:"Organizer pages and registration links for Edmonton youth tournaments.",url:"https://eliteacesathletics.com/showdownseries/tournaments",source:"Last checked 27 Nov 2026"},
-{title:"Alberta Basketball Association",tag:"Provincial / tournaments",body:"Team Alberta tryouts, sanctioned club tournaments and provincial basketball information.",url:"https://www.abbasketball.ca/",source:"Last checked 27 Nov 2026"},
-{title:"EYBA",tag:"Community leagues",body:"Edmonton Youth Basketball Association announcements and zone information.",url:"https://www.eyba.ca/",source:"Last checked 27 Nov 2026"},
-{title:"Genesis YEG",tag:"Club",body:"Programs, travel teams, training and tournament information.",url:"https://genesisbasketballyeg.ca/",source:"Last checked 27 Nov 2026"},
-{title:"GOOD Hoops",tag:"Club",body:"Camps, teams, training and circuit-program updates.",url:"https://goodhoops.ca/",source:"Last checked 27 Nov 2026"},
-{title:"West Elite Basketball Association",tag:"Club",body:"Program, tryout and tournament notices.",url:"https://sites.google.com/view/west-elite-basketball/home",source:"Last checked 27 Nov 2026"},
-{title:"Exposure Events — Alberta",tag:"Tournaments",body:"Tournament platform used by some Alberta event directors.",url:"https://basketball.exposureevents.com/",source:"Last checked 27 Nov 2026"}
+{title:"NorthWest Edmonton Ballers Club",tag:"Club",body:"Training registrations and elite-team tryout notices for northwest Edmonton.",url:"https://www.nwebc.ca/",source:"Last checked 1 Dec 2026"},
+{title:"Altitude Basketball Club",tag:"Club",body:"Spring team, tryout, age-group and fee information for Edmonton-area girls’ programs.",url:"https://www.altitudebasketball.ca/teams",source:"Last checked 1 Dec 2026"},
+{title:"Swoosh Canada Tournaments",tag:"Tournaments",body:"Edmonton tournament dates, divisions, venues and registration links.",url:"https://www.swooshcanadatournaments.com/upcoming-tournaments",source:"Last checked 1 Dec 2026"},
+{title:"Showdown Series",tag:"Tournaments",body:"Organizer pages and registration links for Edmonton youth tournaments.",url:"https://eliteacesathletics.com/showdownseries/tournaments",source:"Last checked 1 Dec 2026"},
+{title:"Alberta Basketball Association",tag:"Provincial / tournaments",body:"Team Alberta tryouts, sanctioned club tournaments and provincial basketball information.",url:"https://www.abbasketball.ca/",source:"Last checked 1 Dec 2026"},
+{title:"EYBA",tag:"Community leagues",body:"Edmonton Youth Basketball Association announcements and zone information.",url:"https://www.eyba.ca/",source:"Last checked 1 Dec 2026"},
+{title:"Genesis YEG",tag:"Club",body:"Programs, travel teams, training and tournament information.",url:"https://genesisbasketballyeg.ca/",source:"Last checked 1 Dec 2026"},
+{title:"GOOD Hoops",tag:"Club",body:"Camps, teams, training and circuit-program updates.",url:"https://goodhoops.ca/",source:"Last checked 1 Dec 2026"},
+{title:"West Elite Basketball Association",tag:"Club",body:"Program, tryout and tournament notices.",url:"https://sites.google.com/view/west-elite-basketball/home",source:"Last checked 1 Dec 2026"},
+{title:"Exposure Events — Alberta",tag:"Tournaments",body:"Tournament platform used by some Alberta event directors.",url:"https://basketball.exposureevents.com/",source:"Last checked 1 Dec 2026"}
 ];
 const modal=document.querySelector("#leadModal"),storageKey="edmoball-family-leads";
 function esc(s){const d=document.createElement("div");d.textContent=s||"";return d.innerHTML}
