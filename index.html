@@ -86,3 +86,4 @@ document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySel
 document.querySelector("#openModal").onclick=()=>modal.showModal();document.querySelector("#cancel").onclick=()=>modal.close();
 document.querySelector("#leadForm").onsubmit=e=>{e.preventDefault();const l={user:true,title:title.value,type:type.value,date:date.value,url:url.value,source:url.value?"Source link":"Family note",body:notes.value||"Needs verification."};const all=leads();all.unshift(l);localStorage.setItem(storageKey,JSON.stringify(all));modal.close();e.target.reset();document.querySelector('.filter[data-filter="all"]').click()};
 </script></body></html>
+
